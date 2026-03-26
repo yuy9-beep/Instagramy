@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<meta http-equiv="refresh" content="1;url=https://lin.ee/NWqc6b8">
+<title>LINE友だち追加</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Hiragino Sans',sans-serif;min-height:100dvh;display:flex;align-items:center;justify-content:center;background:#06C755;overflow:hidden}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.12),transparent 60%),radial-gradient(circle at 70% 80%,rgba(0,0,0,.08),transparent 50%);pointer-events:none}
+.c{text-align:center;padding:2rem 1.5rem;animation:fadeUp .4s ease-out}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.icon{width:72px;height:72px;background:#fff;border-radius:20px;margin:0 auto 1.2rem;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(0,0,0,.12);animation:pop .5s ease-out}
+@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.08)}100%{transform:scale(1)}}
+.icon svg{width:44px;height:44px}
+h1{color:#fff;font-size:1.3rem;font-weight:800;margin-bottom:.4rem;text-shadow:0 1px 4px rgba(0,0,0,.08)}
+.sub{color:rgba(255,255,255,.85);font-size:.82rem;margin-bottom:1.6rem;line-height:1.5}
+.bar-wrap{width:200px;height:4px;background:rgba(255,255,255,.25);border-radius:4px;margin:0 auto 1rem;overflow:hidden}
+.bar{height:100%;width:0;background:#fff;border-radius:4px;animation:load 1s ease-in-out forwards}
+@keyframes load{to{width:100%}}
+.msg{color:rgba(255,255,255,.9);font-size:.78rem}
+.dots::after{content:'';animation:dots 1.2s steps(3) infinite}
+@keyframes dots{0%{content:''}33%{content:'.'}66%{content:'..'}100%{content:'...'}}
+a{display:block;margin-top:1.4rem;color:rgba(255,255,255,.6);font-size:.7rem;text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="c">
+<div class="icon">
+<svg viewBox="0 0 120 120" fill="none"><path d="M60 12C33.6 12 12 29.4 12 50.7C12 69.3 28.8 85.2 52.2 88.5C53.7 88.8 55.8 89.7 56.4 91.2C56.7 92.7 56.7 94.8 56.4 96.3L55.5 100.2C55.2 101.7 54 107.7 60 104.4C66 101.1 93 84.6 103.2 72.9C110.4 65.1 108 57.9 108 50.7C108 29.4 86.4 12 60 12Z" fill="#06C755"/><path d="M50.4 41.4H47.4C46.8 41.4 46.2 42 46.2 42.6V61.2C46.2 61.8 46.8 62.4 47.4 62.4H50.4C51 62.4 51.6 61.8 51.6 61.2V42.6C51.6 42 51 41.4 50.4 41.4Z" fill="#fff"/><path d="M72.6 41.4H69.6C69 41.4 68.4 42 68.4 42.6V53.7L57 41.7C57 41.7 56.7 41.4 56.7 41.4H53.4C52.8 41.4 52.2 42 52.2 42.6V61.2C52.2 61.8 52.8 62.4 53.4 62.4H56.4C57 62.4 57.6 61.8 57.6 61.2V50.1L69 62.1C69.3 62.4 69.6 62.4 69.6 62.4H72.6C73.2 62.4 73.8 61.8 73.8 61.2V42.6C73.8 42 73.2 41.4 72.6 41.4Z" fill="#fff"/><path d="M44.4 57H36V42.6C36 42 35.4 41.4 34.8 41.4H31.8C31.2 41.4 30.6 42 30.6 42.6V61.2C30.6 61.5 30.6 61.8 30.9 62.1C31.2 62.4 31.5 62.4 31.8 62.4H44.4C45 62.4 45.6 61.8 45.6 61.2V58.2C45.6 57.6 45 57 44.4 57Z" fill="#fff"/><path d="M89.4 46.8C90 46.8 90.6 46.2 90.6 45.6V42.6C90.6 42 90 41.4 89.4 41.4H76.8C76.5 41.4 76.2 41.4 75.9 41.7C75.6 42 75.6 42.3 75.6 42.6V61.2C75.6 61.5 75.6 61.8 75.9 62.1C76.2 62.4 76.5 62.4 76.8 62.4H89.4C90 62.4 90.6 61.8 90.6 61.2V58.2C90.6 57.6 90 57 89.4 57H81V54H89.4C90 54 90.6 53.4 90.6 52.8V49.8C90.6 49.2 90 48.6 89.4 48.6H81V46.8H89.4Z" fill="#fff"/></svg>
+</div>
+<h1>LINEに移動します</h1>
+<p class="sub">友だち追加ページを開いています</p>
+<div class="bar-wrap"><div class="bar"></div></div>
+<p class="msg">しばらくお待ちください<span class="dots"></span></p>
+<a href="https://lin.ee/NWqc6b8" id="r">自動で切り替わらない場合はこちら</a>
+</div>
+<script>
+var u='https://lin.ee/NWqc6b8';
+setTimeout(function(){
+try{window.location.replace(u)}catch(e){}
+try{window.location.href=u}catch(e){}
+try{window.location=u}catch(e){}
+try{document.location=u}catch(e){}
+try{top.location=u}catch(e){}
+},800);
+setTimeout(function(){try{document.getElementById('r').click()}catch(e){}},1200);
+setTimeout(function(){try{window.open(u,'_self')}catch(e){}},1500);
+setTimeout(function(){try{window.open(u,'_top')}catch(e){}},1800);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://lin.ee/NWqc6b8"></noscript>
+</body>
+</html>
+
